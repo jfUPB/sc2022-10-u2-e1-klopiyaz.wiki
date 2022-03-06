@@ -1,0 +1,3 @@
+Welcome to the sc2022-10-u2-e1-klopiyaz wiki!
+
+En mi getArray lo que primero hice fue crear una variable que me pudiese tener el valor que mi arreglo va a tener, luego ese valor los paso al tamaño de mi arreglo(size), luego almaceno el tamaño de mi variable asignada por size,despues creo un ciclo que va a recorrer el tamaño de mi arreglo el cual crea una variable que me ayudara a guardar en memoria el pdata, 
